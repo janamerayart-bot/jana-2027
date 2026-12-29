@@ -77,28 +77,12 @@ footer{background:var(--ink);color:#f3e6cf;padding:22px 20px;font-size:16px}foot
 <style>
 #how{padding:46px 20px 50px;background:var(--beige)}#how .in2{max-width:860px;margin:auto}
 #demo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px 40px;align-items:center;margin-top:24px}
-#ph{position:relative;width:236px;height:472px;margin:auto;border-radius:42px;background:#0d0c0b;padding:9px;box-shadow:0 0 0 2px #a89a83,0 26px 44px -12px #6b4a1f88}
-#ph>div{position:relative;height:100%;border-radius:34px;overflow:hidden;background:#fff}
-.sc{position:absolute;inset:0;opacity:0;transition:opacity .6s;padding:44px 14px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-size:14px;line-height:1.5}
-.sc.on{opacity:1}#ph u{position:absolute;top:10px;left:50%;width:66px;height:18px;margin-left:-33px;border-radius:10px;background:#0d0c0b;z-index:3}
-.s1{background:#efe7da;justify-content:flex-end;padding-bottom:60px}.bub{background:#fff;border-radius:16px 4px 16px 16px;padding:8px;width:92%;text-align:start;align-self:flex-start;box-shadow:0 2px 5px #0002}
-.bub i{display:grid;place-items:center;height:104px;border-radius:10px;background:var(--gold);margin-bottom:6px}.bub b{display:block}.bub em{font-style:normal;color:#17618a;font-size:13px}
-.on .bub{animation:in .7s .2s both}
-.s2{background:radial-gradient(#fff6e6,#e8dac4)}.s2 b{font:700 66px/1.3 "El Messiri",Tajawal,sans-serif;color:#a86f16}.s2 svg{position:absolute;inset:0;width:100%;height:100%}.on b{animation:pop 1s .2s both}@keyframes pop{from{opacity:0;transform:scale(.5)}60%{transform:scale(1.1)}}
-.s3{background:#2b2420}.s3 p{color:#f3e6cf}.po{position:relative;width:100%;height:230px}.po svg{position:absolute;width:122px;background:#fffaf1;padding:7px 7px 24px;box-shadow:0 8px 16px #0006}.po svg:nth-child(1){left:6px;top:2px;rotate:-7deg}.po svg:nth-child(2){right:4px;top:34px;rotate:6deg}.po svg:nth-child(3){left:42px;top:88px;rotate:-2deg}
-.on .po svg{animation:in .6s both}.on .po svg:nth-child(2){animation-delay:.5s}.on .po svg:nth-child(3){animation-delay:1s}
-.s4{background:var(--ink);color:#f3e6cf}.wv{display:flex;gap:5px;height:80px;align-items:center;direction:ltr}.wv i{width:5px;height:100%;border-radius:3px;background:var(--gold);transform:scaleY(.25)}.on .wv i{animation:wv .7s ease-in-out infinite alternate}@keyframes wv{to{transform:scaleY(.95)}}
-.s4 b{font:700 30px/1.3 "El Messiri",Tajawal,sans-serif}
+#vb{position:relative;width:min(100%,290px);margin:auto}#vd{display:block;width:100%;aspect-ratio:9/16;border-radius:26px;background:#e8dac4;box-shadow:0 0 0 6px #faf5ec,0 26px 44px -10px #6b4a1f88;cursor:pointer}#snd{position:absolute;top:14px;left:50%;translate:-50% 0;min-height:44px;padding:6px 20px;border-radius:99px;background:#1a1817e0;color:#fff;font-size:16px;white-space:nowrap}
 #st{display:grid;gap:8px;text-align:start}#st button{text-align:start;padding:12px 18px;border-radius:18px;background:none;font-weight:500;line-height:1.5;display:block}#st button b{display:block;font:700 21px/1.4 "El Messiri",Tajawal,sans-serif}#st button[aria-current=true]{background:var(--cream)}
 #also{margin:30px auto 20px;max-width:520px}
 </style>
-<section id="how"><div class="in2"><h2>كيف بتوصل المعايدة؟</h2><p>هيك بيشوفها الشخص من تلفونه. ليلى هون اسم للمثال.</p>
-<div id="demo"><div id="ph" aria-hidden="true"><u></u><div>
-<div class="sc s1 on"><div class="bub"><i><svg width="58" viewBox="0 0 300 300"><path fill="#fff3d9" d="M34 132h232v148H34zM20 92h260v40H20z"/><path fill="#1a1817" d="M130 92h40v188h-40zM150 92C110 96 62 76 74 44c10-24 58-6 76 48 18-54 66-72 76-48 12 32-36 52-76 48z"/></svg></i><b>في إشي صغير إلك</b><em>اكبسي وافتحيه</em></div></div>
-<div class="sc s2"><svg viewBox="0 0 218 454" id="cf"></svg><b>ليلى</b><p>هاي السنة بتبلش باسمك</p></div>
-<div class="sc s3"><div class="po"><svg viewBox="0 0 100 100"><path fill="#d6c1a2" d="M0 0h100v100H0z"/><circle cx="74" cy="26" r="12" fill="#fff3d9"/><path fill="#8a5a10" d="M0 78q30-30 56-10 20-16 44 4v28H0z"/></svg><svg viewBox="0 0 100 100"><path fill="#dba030" d="M0 0h100v100H0z"/><circle cx="38" cy="42" r="13" fill="#1a1817"/><circle cx="64" cy="46" r="12" fill="#5f3d10"/><path fill="#1a1817" d="M14 100q2-40 24-40t24 40z"/><path fill="#5f3d10" d="M44 100q2-36 20-36t22 36z"/></svg><svg viewBox="0 0 100 100"><path fill="#e8dac4" d="M0 0h100v100H0z"/><path fill="#fffaf1" d="M22 56h56v26H22z"/><path fill="#c48b22" d="M22 56h56v9H22zM16 82h68v6H16z"/><path stroke="#1a1817" stroke-width="3" d="M36 56V40M50 56V36M64 56V40"/><circle cx="36" cy="35" r="3.500" fill="#c4371f"/><circle cx="50" cy="31" r="3.500" fill="#c4371f"/><circle cx="64" cy="35" r="3.500" fill="#c4371f"/></svg></div><p>كل كبسة بتفتح صورة وذكرى</p></div>
-<div class="sc s4"><b>صوتكم</b><div class="wv" id="wv"></div><p>"كل سنة وإنت سالمة يا روحي"</p></div>
-</div></div><div id="st"></div></div>
+<section id="how"><div class="in2"><h2>كيف بتوصل المعايدة؟</h2><p>الفكرة كلها بـ30 ثانية. ليلى هون اسم للمثال.</p>
+<div id="demo"><div id="vb"><video id="vd" src="idea.mp4" poster="idea.jpg" muted playsinline loop preload="metadata" aria-label="فيديو 30 ثانية بيشرح المعايدة: رابط، اسم، صور وصوت"></video><button id="snd" type="button">شغلوا الصوت</button></div><div id="st"></div></div>
 <p id="also">بتنفع كمان لعيد ميلاد، خطوبة، شكر لمعلمة، أو معايدة من مصلحة لزباينها.</p>
 <button class="go" id="try">جربوا مع اسم حدا بتحبوه</button></div></section>
 <footer>Jana Art Design<br><a href="tel:0548828955" dir="ltr">054-882-8955</a> <a href="https://www.instagram.com/jana.artdesign" dir="ltr">@jana.artdesign</a></footer>
@@ -139,12 +123,13 @@ $('form').onsubmit=async e=>{e.preventDefault();who=$('name').value.trim().repla
 $('re').onclick=()=>{cancelAnimationFrame(raf);g.clearRect(0,0,W,H);P=[];who='';hero.className='wait';$('make').hidden=true;$('say').hidden=true;$('form').hidden=false;$('top').style.visibility='';$('name').value='';scrollTo({top:0});$('name').focus({preventScroll:true})};
 // الشرح
 const steps=[["بيوصله رابط","بالواتساب، زي أي رسالة. ما بينزل ولا تطبيق."],["بيكبس، وبيطلع اسمه","التصميم معمول إله هو، مش بطاقة جاهزة."],["بيفتح صوركم وذكرياتكم","هو بيكبس وبيكتشف، وحدة وحدة."],["وبيسمع صوتكم","بتسجلوا رسالة بالواتساب، وأنا بركبها جوا."]];
-const scs=document.querySelectorAll('.sc');let cur=0,tm;
-const go=i=>{cur=i;scs.forEach((x,j)=>x.classList.toggle('on',j===i));[...$('st').children].forEach((x,j)=>x.setAttribute('aria-current',j===i))};
-steps.forEach(([a,b],i)=>{const e=document.createElement('button');e.type='button';const h=document.createElement('b');h.textContent=a;e.append(h,b);e.onclick=()=>{clearInterval(tm);tm=null;go(i)};$('st').append(e)});go(0);
-$('wv').innerHTML=[...Array(17)].map((_,i)=>`<i style="animation-delay:${-(i*.37%1.4)}s"></i>`).join('');
-$('cf').innerHTML=[...Array(46)].map(()=>`<rect x="${Math.random()*214}" y="${Math.random()*450}" width="6" height="4" fill="${['#c88c2a','#1a1817','#c4371f','#8a5a10'][Math.random()*4|0]}" transform="rotate(${Math.random()*40-20})" opacity=".8"/>`).join('');
-let ran=false;const seen=new IntersectionObserver(([e])=>{if(e.isIntersecting&&!ran&&!still){ran=true;tm=setInterval(()=>go((cur+1)%4),3400)}},{threshold:.4});seen.observe($('ph'));
+const cue=[7.1,12.2,17,20.5],vd=$('vd');
+steps.forEach(([a,b],i)=>{const e=document.createElement('button');e.type='button';const h=document.createElement('b');h.textContent=a;e.append(h,b);e.onclick=()=>{vd.currentTime=cue[i]+.3;vd.play().catch(()=>{});$('vb').scrollIntoView({block:'center',behavior:still?'auto':'smooth'})};$('st').append(e)});
+vd.ontimeupdate=()=>{const t=vd.currentTime,k=t>23.7?-1:cue.findLastIndex?.(c=>t>=c)??-1;[...$('st').children].forEach((x,j)=>x.setAttribute('aria-current',j===k))};
+let user=false;const lab=()=>{$('snd').textContent=vd.paused?'شغلوا الفيديو':vd.muted?'شغلوا الصوت':'سكروا الصوت'};vd.onplay=vd.onpause=vd.onvolumechange=lab;if(still)lab();
+$('snd').onclick=()=>{if(vd.paused){user=false;vd.muted=false;vd.play().catch(()=>{});return}vd.muted=!vd.muted;if(!vd.muted&&vd.currentTime>3)vd.currentTime=0};
+vd.onclick=()=>{if(vd.paused){user=false;vd.play().catch(()=>{})}else{user=true;vd.pause()}};
+const seen=new IntersectionObserver(([e])=>{if(e.isIntersecting){if(!user&&!still)vd.play().catch(()=>{})}else vd.pause()},{threshold:.35});seen.observe(vd);
 $('try').onclick=()=>{if(who)$('re').click();else{scrollTo({top:0,behavior:still?'auto':'smooth'});$('name').focus({preventScroll:true})}};
 let lw=innerWidth;addEventListener('resize',()=>{if(who&&P.length&&innerWidth!==lw){build();t0=performance.now()-9000;if(still)draw(0)}lw=innerWidth});
 }</script></body></html>
