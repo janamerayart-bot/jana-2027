@@ -9,7 +9,7 @@
 (async()=>{const m=document.getElementById('m');try{
 const h=location.hash.slice(1).match(/^[\w-]{22}/);if(!h){m.textContent='الرابط ناقص. افتحي الرابط الكامل من الرسالة.';return}
 const k=Uint8Array.from(atob(h[0].replace(/-/g,'+').replace(/_/g,'/')+'=='),c=>c.charCodeAt(0));
-const r=await fetch(location.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/')+'data.bin');if(!r.ok)throw 0;
+const r=await fetch(location.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/')+'data.bin?v=6');if(!r.ok)throw 0;
 const d=new Uint8Array(await r.arrayBuffer());
 const key=await crypto.subtle.importKey('raw',k,'AES-GCM',false,['decrypt']);
 const p=await crypto.subtle.decrypt({name:'AES-GCM',iv:d.subarray(0,12)},key,d.subarray(12));
