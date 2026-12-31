@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>في إشي صغير إلك</title>
+<meta property="og:title" content="في إشي صغير إلك"><meta property="og:description" content="افتحيه بهدوء، والصوت شغال">
+<style>html,body{height:100%;margin:0}body{display:grid;place-items:center;background:#f3e6d3;color:#3b2219;font:20px/1.8 Tahoma,sans-serif;text-align:center;padding:24px;box-sizing:border-box}</style>
+</head><body><p id="m">لحظة، عم تفتح...</p><script>
+(async()=>{const m=document.getElementById('m');try{
+const h=location.hash.slice(1).match(/^[\w-]{22}/);if(!h){m.textContent='الرابط ناقص. افتحي الرابط الكامل من الرسالة.';return}
+const k=Uint8Array.from(atob(h[0].replace(/-/g,'+').replace(/_/g,'/')+'=='),c=>c.charCodeAt(0));
+const r=await fetch(location.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/')+'data.bin');if(!r.ok)throw 0;
+const d=new Uint8Array(await r.arrayBuffer());
+const key=await crypto.subtle.importKey('raw',k,'AES-GCM',false,['decrypt']);
+const p=await crypto.subtle.decrypt({name:'AES-GCM',iv:d.subarray(0,12)},key,d.subarray(12));
+const n=new DataView(p).getUint32(0),l=JSON.parse(new TextDecoder().decode(new Uint8Array(p,4,n)));let o=4+n,html='';const u={};
+for(const f of l){const b=new Uint8Array(p,o,f.s);o+=f.s;if(f.n==='index.html')html=new TextDecoder().decode(b);else u[f.n]=URL.createObjectURL(new Blob([b],{type:f.t}))}
+for(const f in u)html=html.split('"'+f+'"').join('"'+u[f]+'"');
+document.open();document.write(html);document.close()
+}catch(e){m.textContent='ما زبطت الصفحة تفتح. تأكدي من الإنترنت ومن الرابط، وجربي كمان مرة.'}})()
+</script></body></html>
